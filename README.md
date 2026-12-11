@@ -18,10 +18,14 @@ Expense tracker helps you record your expense and income, see your spending by c
 
 ## Data model
 
-| Field | Type | Description |
-| --- | --- | --- |
-| id | string | Unique identifier (UUID) |
-| amount | number | Amount in cents |
-| category | string | Category key (e.g. "food") |
-| date | string | ISO date (YYYY-MM-DD) |
-| description | string | What the expense was for |
+| Field       | Type   | Description                |
+| ----------- | ------ | -------------------------- |
+| id          | string | Unique identifier (UUID)   |
+| amount      | number | Amount in cents            |
+| category    | string | Category key (e.g. "food") |
+| date        | string | ISO date (YYYY-MM-DD)      |
+| description | string | What the expense was for   |
+
+## Wireframe
+
+![MVP wireframe](docs/wireframe.png)
